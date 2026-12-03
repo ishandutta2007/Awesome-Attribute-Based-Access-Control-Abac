@@ -132,26 +132,21 @@ A curated list of the best open-source Attribute-Based Access Control (ABAC) & f
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Attribute-Based Access Control (ABAC) market is valued at approximately **$2.1 billion** (growing at ~15.7% CAGR toward ~$7.8 billion over the next decade), while the broader Fine-Grained Authorization (FGA) and Authorization-as-a-Service segment is one of the fastest-growing areas of Identity and Access Management (IAM) and Zero Trust security. The sector is **highly fragmented** at the specialist and developer-tooling layer—with no single dominant pure-play vendor across policy-as-code, ReBAC, and XACML engines—while remaining **moderately to highly concentrated** at the macro cloud/IAM platform layer dominated by hyperscalers and large enterprise identity incumbents.
+
 ## SaaS / Hosted Platforms
 
-
-
-* [Rippling Attribute-Based Access Control (ABAC)](https://rippling.com) - Dynamic workforce access control engine automatically granting, modifying, and revoking employee permissions across apps and devices based on live HRIS attributes (department, role, location, level).
-
-* [Permit.io](https://permit.io) - Full-stack authorization-as-a-service built on OPAL, OPA, and Cedar offering no-code policy editors, RBAC/ABAC/ReBAC modeling, and low-latency edge PDPs.
-
-* [Cerbos Hub](https://cerbos.devproduct/cerbos-hub) - Managed control plane for Cerbos providing CI/CD policy compilation, testing, audit logging, and global distribution of ABAC policy bundles.
-
-* [Aserto](https://aserto.com) - Cloud-native fine-grained authorization platform built on Topaz, OPA, and Zanzibar providing visual policy management, directory sync, and edge authorizers.
-
-* [AuthZed Cloud & Dedicated](https://authzed.com) - Managed enterprise permissions database built on SpiceDB delivering globally distributed, low-latency ReBAC and attribute-based Caveat evaluations.
-
-* [Oso Cloud](https://osohq.com) - Managed authorization-as-a-service enabling engineering teams to model RBAC, ReBAC, and ABAC rules in Polar with distributed data filtering and audit logs.
-
-* [Okta Fine-Grained Authorization (FGA)](https://okta.com) - Cloud-native authorization service built on OpenFGA enabling developers to scale relationship and attribute-based permissions across applications.
-
-* [PlainID](https://plainid.com) - Enterprise Identity-Aware Security and Policy-Based Access Control (PBAC/ABAC) platform governing fine-grained access across cloud, data, APIs, and AI agents.
-
-* [Styra DAS (Declarative Authorization Service)](https://styra.com) - Enterprise control plane built by the creators of Open Policy Agent (OPA) for authoring, testing, distributing, and auditing Rego policies at scale.
-
-* [Axiomatics](https://axiomatics.com) - Enterprise runtime authorization and Attribute-Based Access Control (ABAC) vendor providing dynamic policy management (ALFA/XACML) for regulated industries.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Okta Fine-Grained Authorization (FGA)](https://okta.com) | Cloud-native authorization service built on OpenFGA enabling developers to scale relationship and attribute-based permissions across applications. | ~$3,000/month (Okta enterprise baseline; FGA Enterprise custom-quoted) | Free forever developer tier: up to 100 MAUs, 50,000 tuples, 10 stores, 20 checks/sec, 10 writes/min | ~$35B–$36B market cap / ~$2.9B annual revenue (Okta, Inc.) |
+| [Rippling Attribute-Based Access Control (ABAC)](https://rippling.com) | Dynamic workforce access control engine automatically granting, modifying, and revoking employee permissions across apps and devices based on live HRIS attributes (department, role, location, level). | $8/employee/month base + ~$35–$40/month platform fee (modular; typical SMBs pay $15–$35+ PEPM) | No public self-serve free tier or trial; evaluation via custom sales demo (occasional VC-backed startup promos) | ~$16.8B valuation / >$1B ARR |
+| [Styra DAS (Declarative Authorization Service)](https://styra.com) | Enterprise control plane built by the creators of Open Policy Agent (OPA) for authoring, testing, distributing, and auditing Rego policies at scale. | ~$70/month (lightweight commercial baseline; Pro/Enterprise node-based tiers scale higher) | Free forever tier: baseline OPA operationalization and Kubernetes admission control for small teams/testing | ~$100M–$250M est. valuation / ~$3M–$12M+ est. ARR |
+| [AuthZed Cloud & Dedicated](https://authzed.com) | Managed enterprise permissions database built on SpiceDB delivering globally distributed, low-latency ReBAC and attribute-based Caveat evaluations. | ~$2/hour (~$1,440/month pay-as-you-go for AuthZed Cloud) | Self-hosted SpiceDB is free forever (Apache 2.0); AuthZed Cloud offers $700 promotional starter credits | ~$50M–$100M est. valuation / ~$1.2M–$4M est. ARR |
+| [Permit.io](https://permit.io) | Full-stack authorization-as-a-service built on OPAL, OPA, and Cedar offering no-code policy editors, RBAC/ABAC/ReBAC modeling, and low-latency edge PDPs. | $150/month (Startup tier, up to 10,000 MAUs) | Free forever Community plan: up to 1,000 MAUs, 20 tenants, 3 environments, unlimited queries/PDPs | ~$40M est. valuation / ~$1.5M est. ARR |
+| [PlainID](https://plainid.com) | Enterprise Identity-Aware Security and Policy-Based Access Control (PBAC/ABAC) platform governing fine-grained access across cloud, data, APIs, and AI agents. | ~$100,000/year (est. entry-level enterprise package) | No public self-serve free tier or trial; evaluation via custom sales-led demo and PoC | ~$9M–$15M est. ARR ($96M–$114M raised) |
+| [Axiomatics](https://axiomatics.com) | Enterprise runtime authorization and Attribute-Based Access Control (ABAC) vendor providing dynamic policy management (ALFA/XACML) for regulated industries. | Custom enterprise quote (scaled by PDPs, endpoints, and user volume) | No public self-serve free tier or trial; evaluation via guided demo and managed PoC | ~$5M–$15M+ est. ARR (acquired by Leonardo in July 2025) |
+| [Oso Cloud](https://osohq.com) | Managed authorization-as-a-service enabling engineering teams to model RBAC, ReBAC, and ABAC rules in Polar with distributed data filtering and audit logs. | ~$149/month (Pro/Startup tier) | Free forever Developer tier: up to 5 developers and 100,000 requests/month | ~$7.6M est. ARR ($26M raised) |
+| [Cerbos Hub](https://cerbos.devproduct/cerbos-hub) | Managed control plane for Cerbos providing CI/CD policy compilation, testing, audit logging, and global distribution of ABAC policy bundles. | $25/month (Development tier, first 100 MAPs; Production starts at $933/month for 5,000 MAPs) | Free forever PoC tier: up to 100 MAPs, 1 workspace, 2 developers, 2 simultaneous PDPs, 5 tenants, 1-week audit logs | ~$1.6M–$1.9M est. ARR ($15M+ raised) |
+| [Aserto](https://aserto.com) | Cloud-native fine-grained authorization platform built on Topaz, OPA, and Zanzibar providing visual policy management, directory sync, and edge authorizers. | $0.20/user/month (historical Essentials tier, up to 5,000 users) | Historical free forever Starter tier: up to 1,000 users, 50 policy repos, 100 authorizers (commercial SaaS wound down) | Undisclosed (commercial SaaS wound down) |
