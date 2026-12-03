@@ -37,7 +37,7 @@ A curated, SEO-friendly directory of the best open-source **Attribute-Based Acce
 
 ## 🚀 Open-Source Software
 
-*(Sorted by GitHub Stars_Count descending within each category)*
+*(Sorted by GitHub_Stars_Count descending within each category)*
 
 ### 📜 Policy-as-Code & Decoupled ABAC Policy Engines (OPA / Cerbos / Cedar)
 
